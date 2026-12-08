@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vertical Timeline UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>VERTICAL TIMELINE<br>UI UPGRADE</h1><p>HTML | CSS</p></header>
+<div class="comparison">
+<section class="demo">
+<h2>BASIC VERTICAL TIMELINE</h2>
+<div class="basic-timeline timeline">
+  <article class="basic-item completed" tabindex="0" data-step="0">
+    <span class="basic-node"><span></span></span>
+    <div class="basic-content"><span class="basic-year">2024</span><h3>Project Started</h3><p>Initial planning, research and business analysis.</p></div>
+  </article>
+  <article class="basic-item completed" tabindex="0" data-step="1">
+    <span class="basic-node"><span></span></span>
+    <div class="basic-content"><span class="basic-year">2025</span><h3>Development</h3><p>Core features were implemented and tested.</p></div>
+  </article>
+  <article class="basic-item" tabindex="0" data-step="2">
+    <span class="basic-node"><span></span></span>
+    <div class="basic-content"><span class="basic-year">2026</span><h3>Launch</h3><p>Final release and deployment.</p></div>
+  </article>
+  <article class="basic-item" tabindex="0" data-step="3">
+    <span class="basic-node"><span></span></span>
+    <div class="basic-content"><span class="basic-year">2027</span><h3>Growth</h3><p>User feedback and new features.</p></div>
+  </article>
+</div>
+</section>
+
+<section class="demo premium-demo">
+<h2>PREMIUM VERTICAL TIMELINE</h2>
+<div class="premium-timeline timeline">
+  <div class="premium-rail" aria-hidden="true"></div>
+  <article class="premium-item right completed" tabindex="0" data-step="0">
+    <div class="premium-node"><span>✓</span></div>
+    <div class="premium-content"><span class="premium-year">2024</span>
+      <div class="premium-card"><div class="premium-icon">🚀</div><div class="premium-card-text"><h3>Project Started</h3><p>Initial planning, research and business analysis.</p></div></div>
+    </div>
+  </article>
+  <article class="premium-item left completed" tabindex="0" data-step="1">
+    <div class="premium-node"><span>✓</span></div>
+    <div class="premium-content"><span class="premium-year">2025</span>
+      <div class="premium-card"><div class="premium-icon code-icon">‹/›</div><div class="premium-card-text"><h3>Development</h3><p>Core features were implemented and tested.</p></div></div>
+    </div>
+  </article>
+  <article class="premium-item right current" tabindex="0" data-step="2">
+    <div class="premium-node"><span></span></div>
+    <div class="premium-content"><span class="premium-year">2026</span>
+      <div class="premium-card"><div class="premium-icon">🚀</div><div class="premium-card-text"><h3>Launch</h3><p>Final release and deployment.</p></div></div>
+    </div>
+  </article>
+  <article class="premium-item left" tabindex="0" data-step="3">
+    <div class="premium-node"><span></span></div>
+    <div class="premium-content"><span class="premium-year">2027</span>
+      <div class="premium-card"><div class="premium-icon">↗</div><div class="premium-card-text"><h3>Growth</h3><p>User feedback and new features.</p></div></div>
+    </div>
+  </article>
+</div>
+</section>
+</div>
+
+<section class="code-grid" aria-label="Readable code snippets from the video">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;div class="timeline premium-timeline"&gt;
+  &lt;article class="premium-item completed"&gt;
+    &lt;div class="premium-node completed"&gt;
+      &lt;i data-lucide="check"&gt;&lt;/i&gt;
+    &lt;/div&gt;
+    &lt;div class="premium-content"&gt;
+      &lt;span class="premium-year"&gt;2024&lt;/span&gt;
+      &lt;div class="premium-card"&gt;
+        &lt;div class="premium-icon"&gt;&lt;/div&gt;
+        &lt;div class="premium-card-text"&gt;
+          &lt;h3&gt;Project Started&lt;/h3&gt;
+          &lt;p&gt;Initial planning, research and
+          business analysis.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/article&gt;
+  &lt;!-- Premium Item 2 --&gt;
+  &lt;article class="premium-item"&gt;&lt;/article&gt;
+&lt;/div&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-node</em> {
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(135deg,
+    #1685ff, #762cf2);
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 6px rgba(104,76,240,.12);
+  transition: transform .35s ease,
+    box-shadow .35s ease;
+}
+
+<em>.premium-timeline::before</em> {
+  background: linear-gradient(to bottom,
+    #1685ff 0%, #6c35f4 48%,
+    #a52cf1 100%);
+  box-shadow: 0 0 14px rgba(91,66,240,.22);
+  animation: premiumReveal .8s ease both;
+}</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
